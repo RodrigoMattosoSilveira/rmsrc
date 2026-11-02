@@ -55,7 +55,7 @@ alias mru='make run_ui'
 
 alias mcc='make clean_certificates'
 alias mcg='make clean_grpc'
-alias mc='make clean'
+alias mcl='make clean'
 cd 
 #####
 # terminal prompt
