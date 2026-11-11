@@ -56,7 +56,10 @@ alias mru='make run_ui'
 alias mcc='make clean_certificates'
 alias mcg='make clean_grpc'
 alias mcl='make clean'
-cd 
+
+# git alias
+alias gba='git branch -a'
+
 #####
 # terminal prompt
 #####
