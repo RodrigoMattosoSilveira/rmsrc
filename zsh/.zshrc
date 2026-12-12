@@ -29,6 +29,7 @@ alias toccOld='ssh deploy@5.78.208.230'
 alias tocc="ssh -i /Users/rodrigosilveira/.ssh/callitcureit-github-actions/callitcureit_github_actions_deploy 'deploy@5.78.208.230'"
 alias toersrms='ssh ers-rodrigo'
 alias toersdeploy='ssh -o "ServerAliveInterval 60" -o "ServerAliveCountMax 3" ers-deploy'
+alias toers-bk='ssh -i ~/.ssh/ers-deploy -o IdentitiesOnly=yes deploy@104.204.69.107'
 alias flshdns='sudo killall -HUP mDNSResponder && sudo killall mDNSResponderHelper && sudo dscacheutil -flushcache'
 
 # Navigating aliases
